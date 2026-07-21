@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Muhammad Egbaria
 
 🎓💻 Junior full-stack & AI backend developer. CS graduate. Building RAG pipelines, LLM agents, and full-stack apps.
+
 [![Download CV](https://img.shields.io/badge/Download-CV-blue?style=for-the-badge)](https://github.com/Muhammadegb1/Muhammadegb1/raw/main/Muhammad_Cv.pdf)
 
 ---
